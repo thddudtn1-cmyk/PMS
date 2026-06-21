@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>HANA SFA</title>
+    <!-- bugReport CSS -->
+    <link rel="stylesheet" href="/css/bugReport.css">
+    <link rel="stylesheet" href="/css/projectWbs.css">
+    <link rel="stylesheet" href="/css/appMenu.css">
+    <link rel="stylesheet" href="/css/paintUtil.css">
+</head>
+<body>
+
+    <!-- 여기가 실제 페이지 내용 -->
+    <h1>데모</h1>
+
+    <!-- ★ 메인 메뉴 -->
+    <div id="appMainMenu" class="app-main-menu">
+        <button id="btnAppLogin" type="button" class="app-login-btn">🔑 로그인</button>
+        <div id="appLoggedInMenu" class="app-logged-in-menu" style="display:none;">
+            <div id="appUserRoleBadge" class="app-user-role-badge"></div>
+            <div class="app-menu-group">
+                <button id="btnBugReportMain" type="button" class="bug-report-main-btn">🐛 버그 리포트</button>
+                <div id="bugDropdownMenu" class="app-dropdown"></div>
+            </div>
+            <div class="app-menu-group">
+                <button id="btnWbsMain" type="button" class="wbs-main-btn">📋 작업 관리</button>
+                <div id="wbsDropdownMenu" class="app-dropdown"></div>
+            </div>
+            <button id="btnAppLogout" type="button" class="app-logout-btn">🔄 로그아웃</button>
+        </div>
+    </div>
+
+    <!-- jQuery (bugReport.js 의존) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- html2canvas (captureUtil.js) -->
+    <script src="/js/captureUtil.js"></script>
+    <script src="/js/paintUtil.js"></script>
+
+    <!-- bugReport.js 본체 -->
+    <script src="/js/bugReport.js"></script>
+	<!-- bugReport.js 본체 -->
+	<script src="/js/bugReportStats.js"></script>
+
+    <!-- 프로젝트 WBS 작업관리 -->
+    <script src="/js/projectWbs.js"></script>
+    <script src="/js/projectWbsStats.js"></script>
+    <script src="/js/appMenu.js"></script>
+</body>
+</html>
